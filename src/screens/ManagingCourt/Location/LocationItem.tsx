@@ -11,7 +11,8 @@ import {
   ActivityIndicator,
   Alert,
 } from "react-native";
-import { Swipeable } from "react-native-gesture-handler";
+// import { Swipeable } from "react-native-gesture-handler";
+import Swipeable from "react-native-gesture-handler/ReanimatedSwipeable";
 import { Ionicons, MaterialCommunityIcons } from "@expo/vector-icons";
 import { styles } from "./ManageLocationScreen.styles"; // Import file style chung
 import { manageCourtService } from "../../../services/manageCourtService"; // Import service để gọi API
